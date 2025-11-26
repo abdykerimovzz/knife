@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20200714/pngtree-modern-double-color-futuristic-neon-background-image_351866.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+
+}
+
+.todo-container {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 1.25rem;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.249);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.todo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.todo-input-wrap {
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.todo-input {
+    flex: 1 1 auto;
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.todo-list {
+    margin-top: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px dashed #e8e8e8;
+}
+
+.todo-item .meta {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.todo-label {
+    font-size: 1rem;
+}
+
+.completed .todo-label {
+    text-decoration: line-through;
+    color: #b2b0b0;
+}
+
+.btn {
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    background: #fff;
+    cursor: pointer;
+}
+
+.btn:hover {
+    border-color: #dcdada
+}
+
+.delete {
+    color: #ef4444;
+    border-color: #fee2e2
+}
+
+.count {
+    font-size: 0.9rem;
+    color: #e1e0e0
+}
+
+.empty {
+    color: #888;
+    text-align: center;
+    padding: 1rem
+}
